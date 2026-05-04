@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Aprendendo MVC: Local vs API</title>
+</head>
+
+<body>
+  <main class="container">
+    <h1>Evolução do Projeto: Lista de Nomes</h1>
+
+    <div class="split-view">
+      <!-- ETAPA 1: LOCAL -->
+      <section class="card etapa-local">
+        <h2>Etapa 1: Local (Browser)</h2>
+        <p class="descricao">Os dados ficam salvos apenas na memória do navegador.</p>
+        
+        <div class="caixa-formulario">
+          <input id="campo_nome_local" type="text" placeholder="Nome local" aria-label="Digite um nome" />
+          <button id="botao_adicionar_local">Adicionar Local</button>
+        </div>
+
+        <div class="lista-container">
+          <h3>Lista Local</h3>
+          <ul id="lista_nomes_local" class="lista"></ul>
+        </div>
+      </section>
+
+      <!-- ETAPA 2: API -->
+      <section class="card etapa-api">
+        <h2>Etapa 2: Com API (Servidor)</h2>
+        <p class="descricao">Os dados são enviados para o servidor via API.</p>
+
+        <div class="caixa-formulario">
+          <input id="campo_nome_api" type="text" placeholder="Nome para API" aria-label="Digite um nome" />
+          <button id="botao_adicionar_api" class="btn-api">Adicionar na API</button>
+        </div>
+
+        <div class="lista-container">
+          <h3>Lista no Servidor</h3>
+          <ul id="lista_nomes_api" class="lista"></ul>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Carregando os dois scripts para comparação -->
+  <script src="script.js"></script>
+  <script src="script-api.js"></script>
+</body>
+
+</html>
